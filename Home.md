@@ -14,3 +14,8 @@ Prototipação
 
 
 ![](https://github.com/renanalano/Estudo-de-Caso-Proxy_de_Autentica-o/blob/master/diagramas/Diagrama%20de%20Sequencia%20-%20Autentica%C3%A7%C3%A3o.png)
+
+![](https://github.com/renanalano/Estudo-de-Caso-Proxy_de_Autentica-o/blob/master/diagramas/Diagrama%20de%20Componentes.png)
+
+
+![](https://github.com/renanalano/Estudo-de-Caso-Proxy_de_Autentica-o/blob/master/diagramas/Diagrama%20de%20Implanta%C3%A7%C3%A3o.png)
